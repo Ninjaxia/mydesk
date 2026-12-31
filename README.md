@@ -1,6 +1,6 @@
 # My desk
 
-自己做的 Mac 桌面，功能是根据个人喜好一点点添加的。若有需要的功能，可留言。
+自己做的 Mac 桌面，功能是根据个人喜好一点点添加的。若有需要的功能，可在上方 Issues 里留言。
 
 一个 macOS 桌面卡片小工具：无底板白字、直接贴在壁纸上，不占 Dock、不进程序坞图标栏（菜单栏常驻）。
 
@@ -24,8 +24,8 @@
 ## 安装（从源码构建）
 
 ```bash
-git clone <仓库地址>
-cd my-desk
+git clone https://github.com/Ninjaxia/mydesk.git
+cd mydesk
 ./build.sh
 ```
 
