@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Build products
+*.app/
+*.dmg
+*.zip
+build/
+DerivedData/
+
+# Personal assets — do not commit your own wallpaper/icons unless you own the rights
+assets/*.png
+assets/*.jpg
+assets/*.jpeg
+assets/*.webp
+wallpaper*.jpg
+
+# Local config & backups
+config.json
+*.bak
+*.bak-*
+
+# Editor / tooling
+.swiftpm/
+xcuserdata/
